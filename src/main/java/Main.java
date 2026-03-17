@@ -10,6 +10,7 @@ public class Main {
 
         manipulator.aToAt();
         manipulator.appendExclaim();
+        manipulator.vowelExclaim();
 
         System.out.println(manipulator);
     }
